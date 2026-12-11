@@ -1,0 +1,2606 @@
+{
+  "interfaceTypes": {},
+  "sharedPropertyTypes": {},
+  "objectTypes": {
+    "MailRouteRule": {
+      "objectType": {
+        "apiName": "MailRouteRule",
+        "description": "Pure aiueos mailer route admission rule (aiueos/mailer-route.edn & mailer_route.cljk) enforcing fail-closed JSON validation and zero plaintext fallback hosts.",
+        "displayName": "Mail Route Rule",
+        "pluralDisplayName": "",
+        "primaryKey": "ruleId",
+        "titleProperty": "nsidPrefix",
+        "icon": {
+          "type": "blueprint",
+          "color": "#2D72D2",
+          "name": "cube"
+        },
+        "status": "ACTIVE",
+        "properties": {
+          "ruleId": {
+            "displayName": "RuleId",
+            "rid": "ri.MailRouteRule.ruleId",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "nsidPrefix": {
+            "displayName": "NsidPrefix",
+            "rid": "ri.MailRouteRule.nsidPrefix",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "wasmComponent": {
+            "displayName": "WasmComponent",
+            "rid": "ri.MailRouteRule.wasmComponent",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "wasmFilename": {
+            "displayName": "WasmFilename",
+            "rid": "ri.MailRouteRule.wasmFilename",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "routeDecision": {
+            "displayName": "RouteDecision",
+            "rid": "ri.MailRouteRule.routeDecision",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "directReadAllowed": {
+            "displayName": "DirectReadAllowed",
+            "rid": "ri.MailRouteRule.directReadAllowed",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "boolean"
+            },
+            "typeClasses": []
+          },
+          "plaintextFallbackCount": {
+            "displayName": "PlaintextFallbackCount",
+            "rid": "ri.MailRouteRule.plaintextFallbackCount",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "integer"
+            },
+            "typeClasses": []
+          },
+          "memoryPages": {
+            "displayName": "MemoryPages",
+            "rid": "ri.MailRouteRule.memoryPages",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "integer"
+            },
+            "typeClasses": []
+          },
+          "fuelLimit": {
+            "displayName": "FuelLimit",
+            "rid": "ri.MailRouteRule.fuelLimit",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "integer"
+            },
+            "typeClasses": []
+          },
+          "effectsEmpty": {
+            "displayName": "EffectsEmpty",
+            "rid": "ri.MailRouteRule.effectsEmpty",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "boolean"
+            },
+            "typeClasses": []
+          },
+          "egressPermitted": {
+            "displayName": "EgressPermitted",
+            "rid": "ri.MailRouteRule.egressPermitted",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "boolean"
+            },
+            "typeClasses": []
+          },
+          "dryRunVerified": {
+            "displayName": "DryRunVerified",
+            "rid": "ri.MailRouteRule.dryRunVerified",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "boolean"
+            },
+            "typeClasses": []
+          },
+          "executionMode": {
+            "displayName": "ExecutionMode",
+            "rid": "ri.MailRouteRule.executionMode",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "validationDigest": {
+            "displayName": "ValidationDigest",
+            "rid": "ri.MailRouteRule.validationDigest",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "status": {
+            "displayName": "Status",
+            "rid": "ri.MailRouteRule.status",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "verifiedAt": {
+            "displayName": "VerifiedAt",
+            "rid": "ri.MailRouteRule.verifiedAt",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "timestamp"
+            },
+            "typeClasses": []
+          }
+        },
+        "rid": "ri.MailRouteRule",
+        "aliases": [],
+        "datasources": []
+      },
+      "implementsInterfaces": [],
+      "implementsInterfaces2": {},
+      "sharedPropertyTypeMapping": {},
+      "linkTypes": [
+        {
+          "linkTypeRid": "ri.MailRouteRule.route-rule-envelopes.PrivateMailEnvelope",
+          "status": "ACTIVE",
+          "cardinality": "MANY",
+          "apiName": "envelopes",
+          "displayName": "Private Mail Envelope",
+          "objectTypeApiName": "PrivateMailEnvelope"
+        },
+        {
+          "linkTypeRid": "ri.MailRouteRule.route-rule-verification-runs.OtehonVerificationRun",
+          "status": "ACTIVE",
+          "cardinality": "MANY",
+          "apiName": "verificationRuns",
+          "displayName": "Otehon Verification Run",
+          "objectTypeApiName": "OtehonVerificationRun"
+        }
+      ]
+    },
+    "MailBinding": {
+      "objectType": {
+        "apiName": "MailBinding",
+        "description": "Authenticated address-to-holder DID and key-fingerprint binding aligned with proto/v1/mailer.proto AliasAddress and otehon/src/mail/private_mail.cljc :bindings!.",
+        "displayName": "Mail Binding",
+        "pluralDisplayName": "",
+        "primaryKey": "bindingId",
+        "titleProperty": "aliasAddress",
+        "icon": {
+          "type": "blueprint",
+          "color": "#2D72D2",
+          "name": "cube"
+        },
+        "status": "ACTIVE",
+        "properties": {
+          "bindingId": {
+            "displayName": "BindingId",
+            "rid": "ri.MailBinding.bindingId",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "aliasAddress": {
+            "displayName": "AliasAddress",
+            "rid": "ri.MailBinding.aliasAddress",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "holderDid": {
+            "displayName": "HolderDid",
+            "rid": "ri.MailBinding.holderDid",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "credentialKeyFingerprint": {
+            "displayName": "CredentialKeyFingerprint",
+            "rid": "ri.MailBinding.credentialKeyFingerprint",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "isActive": {
+            "displayName": "IsActive",
+            "rid": "ri.MailBinding.isActive",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "boolean"
+            },
+            "typeClasses": []
+          },
+          "egressPermitted": {
+            "displayName": "EgressPermitted",
+            "rid": "ri.MailBinding.egressPermitted",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "boolean"
+            },
+            "typeClasses": []
+          },
+          "dryRunVerified": {
+            "displayName": "DryRunVerified",
+            "rid": "ri.MailBinding.dryRunVerified",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "boolean"
+            },
+            "typeClasses": []
+          },
+          "executionMode": {
+            "displayName": "ExecutionMode",
+            "rid": "ri.MailBinding.executionMode",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "validationDigest": {
+            "displayName": "ValidationDigest",
+            "rid": "ri.MailBinding.validationDigest",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "status": {
+            "displayName": "Status",
+            "rid": "ri.MailBinding.status",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "boundAt": {
+            "displayName": "BoundAt",
+            "rid": "ri.MailBinding.boundAt",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "timestamp"
+            },
+            "typeClasses": []
+          }
+        },
+        "rid": "ri.MailBinding",
+        "aliases": [],
+        "datasources": []
+      },
+      "implementsInterfaces": [],
+      "implementsInterfaces2": {},
+      "sharedPropertyTypeMapping": {},
+      "linkTypes": [
+        {
+          "linkTypeRid": "ri.MailBinding.binding-envelopes.PrivateMailEnvelope",
+          "status": "ACTIVE",
+          "cardinality": "MANY",
+          "apiName": "envelopes",
+          "displayName": "Private Mail Envelope",
+          "objectTypeApiName": "PrivateMailEnvelope"
+        }
+      ]
+    },
+    "DeliveryAuthoritySnapshot": {
+      "objectType": {
+        "apiName": "DeliveryAuthoritySnapshot",
+        "description": "Signed dango delivery authority snapshot (otehon/src/mail/{otehon,browser}_delivery_host.cljc) with freshness bounds and fail-closed revocation status.",
+        "displayName": "Delivery Authority Snapshot",
+        "pluralDisplayName": "",
+        "primaryKey": "snapshotId",
+        "titleProperty": "tenantId",
+        "icon": {
+          "type": "blueprint",
+          "color": "#2D72D2",
+          "name": "cube"
+        },
+        "status": "ACTIVE",
+        "properties": {
+          "snapshotId": {
+            "displayName": "SnapshotId",
+            "rid": "ri.DeliveryAuthoritySnapshot.snapshotId",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "tenantId": {
+            "displayName": "TenantId",
+            "rid": "ri.DeliveryAuthoritySnapshot.tenantId",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "holderDid": {
+            "displayName": "HolderDid",
+            "rid": "ri.DeliveryAuthoritySnapshot.holderDid",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "snapshotCid": {
+            "displayName": "SnapshotCid",
+            "rid": "ri.DeliveryAuthoritySnapshot.snapshotCid",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "snapshotSha256": {
+            "displayName": "SnapshotSha256",
+            "rid": "ri.DeliveryAuthoritySnapshot.snapshotSha256",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "trustRootSha256": {
+            "displayName": "TrustRootSha256",
+            "rid": "ri.DeliveryAuthoritySnapshot.trustRootSha256",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "maxBytes": {
+            "displayName": "MaxBytes",
+            "rid": "ri.DeliveryAuthoritySnapshot.maxBytes",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "integer"
+            },
+            "typeClasses": []
+          },
+          "isRevoked": {
+            "displayName": "IsRevoked",
+            "rid": "ri.DeliveryAuthoritySnapshot.isRevoked",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "boolean"
+            },
+            "typeClasses": []
+          },
+          "issuedAt": {
+            "displayName": "IssuedAt",
+            "rid": "ri.DeliveryAuthoritySnapshot.issuedAt",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "timestamp"
+            },
+            "typeClasses": []
+          },
+          "expiresAt": {
+            "displayName": "ExpiresAt",
+            "rid": "ri.DeliveryAuthoritySnapshot.expiresAt",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "timestamp"
+            },
+            "typeClasses": []
+          },
+          "egressPermitted": {
+            "displayName": "EgressPermitted",
+            "rid": "ri.DeliveryAuthoritySnapshot.egressPermitted",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "boolean"
+            },
+            "typeClasses": []
+          },
+          "dryRunVerified": {
+            "displayName": "DryRunVerified",
+            "rid": "ri.DeliveryAuthoritySnapshot.dryRunVerified",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "boolean"
+            },
+            "typeClasses": []
+          },
+          "executionMode": {
+            "displayName": "ExecutionMode",
+            "rid": "ri.DeliveryAuthoritySnapshot.executionMode",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "validationDigest": {
+            "displayName": "ValidationDigest",
+            "rid": "ri.DeliveryAuthoritySnapshot.validationDigest",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "status": {
+            "displayName": "Status",
+            "rid": "ri.DeliveryAuthoritySnapshot.status",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          }
+        },
+        "rid": "ri.DeliveryAuthoritySnapshot",
+        "aliases": [],
+        "datasources": []
+      },
+      "implementsInterfaces": [],
+      "implementsInterfaces2": {},
+      "sharedPropertyTypeMapping": {},
+      "linkTypes": [
+        {
+          "linkTypeRid": "ri.DeliveryAuthoritySnapshot.snapshot-envelopes.PrivateMailEnvelope",
+          "status": "ACTIVE",
+          "cardinality": "MANY",
+          "apiName": "envelopes",
+          "displayName": "Private Mail Envelope",
+          "objectTypeApiName": "PrivateMailEnvelope"
+        },
+        {
+          "linkTypeRid": "ri.DeliveryAuthoritySnapshot.snapshot-revocations.RevocationReceipt",
+          "status": "ACTIVE",
+          "cardinality": "MANY",
+          "apiName": "revocations",
+          "displayName": "Revocation Receipt",
+          "objectTypeApiName": "RevocationReceipt"
+        }
+      ]
+    },
+    "PrivateMailEnvelope": {
+      "objectType": {
+        "apiName": "PrivateMailEnvelope",
+        "description": "Ciphertext-only E2EE private mail envelope metadata (awai.mail/private-message-v1). Stores zero plaintext body, private keys, or raw passphrases per ADR-0093.",
+        "displayName": "Private Mail Envelope",
+        "pluralDisplayName": "",
+        "primaryKey": "envelopeId",
+        "titleProperty": "messageId",
+        "icon": {
+          "type": "blueprint",
+          "color": "#2D72D2",
+          "name": "cube"
+        },
+        "status": "ACTIVE",
+        "properties": {
+          "envelopeId": {
+            "displayName": "EnvelopeId",
+            "rid": "ri.PrivateMailEnvelope.envelopeId",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "messageId": {
+            "displayName": "MessageId",
+            "rid": "ri.PrivateMailEnvelope.messageId",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "schemaVersion": {
+            "displayName": "SchemaVersion",
+            "rid": "ri.PrivateMailEnvelope.schemaVersion",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "ruleId": {
+            "displayName": "RuleId",
+            "rid": "ri.PrivateMailEnvelope.ruleId",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "snapshotId": {
+            "displayName": "SnapshotId",
+            "rid": "ri.PrivateMailEnvelope.snapshotId",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "bindingId": {
+            "displayName": "BindingId",
+            "rid": "ri.PrivateMailEnvelope.bindingId",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "authorDid": {
+            "displayName": "AuthorDid",
+            "rid": "ri.PrivateMailEnvelope.authorDid",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "recipientCount": {
+            "displayName": "RecipientCount",
+            "rid": "ri.PrivateMailEnvelope.recipientCount",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "integer"
+            },
+            "typeClasses": []
+          },
+          "ciphertextCid": {
+            "displayName": "CiphertextCid",
+            "rid": "ri.PrivateMailEnvelope.ciphertextCid",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "ciphertextSha256": {
+            "displayName": "CiphertextSha256",
+            "rid": "ri.PrivateMailEnvelope.ciphertextSha256",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "emailStatus": {
+            "displayName": "EmailStatus",
+            "rid": "ri.PrivateMailEnvelope.emailStatus",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "bccSupported": {
+            "displayName": "BccSupported",
+            "rid": "ri.PrivateMailEnvelope.bccSupported",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "boolean"
+            },
+            "typeClasses": []
+          },
+          "egressPermitted": {
+            "displayName": "EgressPermitted",
+            "rid": "ri.PrivateMailEnvelope.egressPermitted",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "boolean"
+            },
+            "typeClasses": []
+          },
+          "dryRunVerified": {
+            "displayName": "DryRunVerified",
+            "rid": "ri.PrivateMailEnvelope.dryRunVerified",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "boolean"
+            },
+            "typeClasses": []
+          },
+          "executionMode": {
+            "displayName": "ExecutionMode",
+            "rid": "ri.PrivateMailEnvelope.executionMode",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "validationDigest": {
+            "displayName": "ValidationDigest",
+            "rid": "ri.PrivateMailEnvelope.validationDigest",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "status": {
+            "displayName": "Status",
+            "rid": "ri.PrivateMailEnvelope.status",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "sealedAt": {
+            "displayName": "SealedAt",
+            "rid": "ri.PrivateMailEnvelope.sealedAt",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "timestamp"
+            },
+            "typeClasses": []
+          }
+        },
+        "rid": "ri.PrivateMailEnvelope",
+        "aliases": [],
+        "datasources": []
+      },
+      "implementsInterfaces": [],
+      "implementsInterfaces2": {},
+      "sharedPropertyTypeMapping": {},
+      "linkTypes": [
+        {
+          "linkTypeRid": "ri.MailRouteRule.route-rule-envelopes.PrivateMailEnvelope",
+          "status": "ACTIVE",
+          "apiName": "routeRule",
+          "displayName": "Mail Route Rule",
+          "objectTypeApiName": "MailRouteRule",
+          "cardinality": "ONE",
+          "foreignKeyPropertyApiName": "ruleId"
+        },
+        {
+          "linkTypeRid": "ri.DeliveryAuthoritySnapshot.snapshot-envelopes.PrivateMailEnvelope",
+          "status": "ACTIVE",
+          "apiName": "authoritySnapshot",
+          "displayName": "Delivery Authority Snapshot",
+          "objectTypeApiName": "DeliveryAuthoritySnapshot",
+          "cardinality": "ONE",
+          "foreignKeyPropertyApiName": "snapshotId"
+        },
+        {
+          "linkTypeRid": "ri.MailBinding.binding-envelopes.PrivateMailEnvelope",
+          "status": "ACTIVE",
+          "apiName": "mailBinding",
+          "displayName": "Mail Binding",
+          "objectTypeApiName": "MailBinding",
+          "cardinality": "ONE",
+          "foreignKeyPropertyApiName": "bindingId"
+        },
+        {
+          "linkTypeRid": "ri.PrivateMailEnvelope.envelope-revocations.RevocationReceipt",
+          "status": "ACTIVE",
+          "cardinality": "MANY",
+          "apiName": "revocations",
+          "displayName": "Revocation Receipt",
+          "objectTypeApiName": "RevocationReceipt"
+        }
+      ]
+    },
+    "RevocationReceipt": {
+      "objectType": {
+        "apiName": "RevocationReceipt",
+        "description": "Signed local revocation receipt blocking future delivery or plaintext release for a revoked CID or delivery authority snapshot.",
+        "displayName": "Revocation Receipt",
+        "pluralDisplayName": "",
+        "primaryKey": "revocationId",
+        "titleProperty": "revokedCid",
+        "icon": {
+          "type": "blueprint",
+          "color": "#2D72D2",
+          "name": "cube"
+        },
+        "status": "ACTIVE",
+        "properties": {
+          "revocationId": {
+            "displayName": "RevocationId",
+            "rid": "ri.RevocationReceipt.revocationId",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "snapshotId": {
+            "displayName": "SnapshotId",
+            "rid": "ri.RevocationReceipt.snapshotId",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "envelopeId": {
+            "displayName": "EnvelopeId",
+            "rid": "ri.RevocationReceipt.envelopeId",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "tenantId": {
+            "displayName": "TenantId",
+            "rid": "ri.RevocationReceipt.tenantId",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "revokedCid": {
+            "displayName": "RevokedCid",
+            "rid": "ri.RevocationReceipt.revokedCid",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "revocationScope": {
+            "displayName": "RevocationScope",
+            "rid": "ri.RevocationReceipt.revocationScope",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "reasonCode": {
+            "displayName": "ReasonCode",
+            "rid": "ri.RevocationReceipt.reasonCode",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "egressPermitted": {
+            "displayName": "EgressPermitted",
+            "rid": "ri.RevocationReceipt.egressPermitted",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "boolean"
+            },
+            "typeClasses": []
+          },
+          "dryRunVerified": {
+            "displayName": "DryRunVerified",
+            "rid": "ri.RevocationReceipt.dryRunVerified",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "boolean"
+            },
+            "typeClasses": []
+          },
+          "executionMode": {
+            "displayName": "ExecutionMode",
+            "rid": "ri.RevocationReceipt.executionMode",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "validationDigest": {
+            "displayName": "ValidationDigest",
+            "rid": "ri.RevocationReceipt.validationDigest",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "status": {
+            "displayName": "Status",
+            "rid": "ri.RevocationReceipt.status",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "revokedAt": {
+            "displayName": "RevokedAt",
+            "rid": "ri.RevocationReceipt.revokedAt",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "timestamp"
+            },
+            "typeClasses": []
+          }
+        },
+        "rid": "ri.RevocationReceipt",
+        "aliases": [],
+        "datasources": []
+      },
+      "implementsInterfaces": [],
+      "implementsInterfaces2": {},
+      "sharedPropertyTypeMapping": {},
+      "linkTypes": [
+        {
+          "linkTypeRid": "ri.DeliveryAuthoritySnapshot.snapshot-revocations.RevocationReceipt",
+          "status": "ACTIVE",
+          "apiName": "authoritySnapshot",
+          "displayName": "Delivery Authority Snapshot",
+          "objectTypeApiName": "DeliveryAuthoritySnapshot",
+          "cardinality": "ONE",
+          "foreignKeyPropertyApiName": "snapshotId"
+        },
+        {
+          "linkTypeRid": "ri.PrivateMailEnvelope.envelope-revocations.RevocationReceipt",
+          "status": "ACTIVE",
+          "apiName": "envelope",
+          "displayName": "Private Mail Envelope",
+          "objectTypeApiName": "PrivateMailEnvelope",
+          "cardinality": "ONE",
+          "foreignKeyPropertyApiName": "envelopeId"
+        }
+      ]
+    },
+    "OtehonVerificationRun": {
+      "objectType": {
+        "apiName": "OtehonVerificationRun",
+        "description": "Typed otehon/verify-local.mts execution record verifying pinned repository commits, clean worktrees, and all 7 CLJC mail verification suites.",
+        "displayName": "Otehon Verification Run",
+        "pluralDisplayName": "",
+        "primaryKey": "runId",
+        "titleProperty": "executionPlane",
+        "icon": {
+          "type": "blueprint",
+          "color": "#2D72D2",
+          "name": "cube"
+        },
+        "status": "ACTIVE",
+        "properties": {
+          "runId": {
+            "displayName": "RunId",
+            "rid": "ri.OtehonVerificationRun.runId",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "ruleId": {
+            "displayName": "RuleId",
+            "rid": "ri.OtehonVerificationRun.ruleId",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "executionPlane": {
+            "displayName": "ExecutionPlane",
+            "rid": "ri.OtehonVerificationRun.executionPlane",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "apexCommit": {
+            "displayName": "ApexCommit",
+            "rid": "ri.OtehonVerificationRun.apexCommit",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "kbbCommit": {
+            "displayName": "KbbCommit",
+            "rid": "ri.OtehonVerificationRun.kbbCommit",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "kotobaCommitPrimary": {
+            "displayName": "KotobaCommitPrimary",
+            "rid": "ri.OtehonVerificationRun.kotobaCommitPrimary",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "kotobaCommitSecondary": {
+            "displayName": "KotobaCommitSecondary",
+            "rid": "ri.OtehonVerificationRun.kotobaCommitSecondary",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "suiteCount": {
+            "displayName": "SuiteCount",
+            "rid": "ri.OtehonVerificationRun.suiteCount",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "integer"
+            },
+            "typeClasses": []
+          },
+          "cleanWorktreesVerified": {
+            "displayName": "CleanWorktreesVerified",
+            "rid": "ri.OtehonVerificationRun.cleanWorktreesVerified",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "boolean"
+            },
+            "typeClasses": []
+          },
+          "dryRunOnly": {
+            "displayName": "DryRunOnly",
+            "rid": "ri.OtehonVerificationRun.dryRunOnly",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "boolean"
+            },
+            "typeClasses": []
+          },
+          "egressPermitted": {
+            "displayName": "EgressPermitted",
+            "rid": "ri.OtehonVerificationRun.egressPermitted",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "boolean"
+            },
+            "typeClasses": []
+          },
+          "dryRunVerified": {
+            "displayName": "DryRunVerified",
+            "rid": "ri.OtehonVerificationRun.dryRunVerified",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "boolean"
+            },
+            "typeClasses": []
+          },
+          "executionMode": {
+            "displayName": "ExecutionMode",
+            "rid": "ri.OtehonVerificationRun.executionMode",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "validationDigest": {
+            "displayName": "ValidationDigest",
+            "rid": "ri.OtehonVerificationRun.validationDigest",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "status": {
+            "displayName": "Status",
+            "rid": "ri.OtehonVerificationRun.status",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "string"
+            },
+            "typeClasses": []
+          },
+          "verifiedAt": {
+            "displayName": "VerifiedAt",
+            "rid": "ri.OtehonVerificationRun.verifiedAt",
+            "status": {
+              "type": "active"
+            },
+            "visibility": "NORMAL",
+            "dataType": {
+              "type": "timestamp"
+            },
+            "typeClasses": []
+          }
+        },
+        "rid": "ri.OtehonVerificationRun",
+        "aliases": [],
+        "datasources": []
+      },
+      "implementsInterfaces": [],
+      "implementsInterfaces2": {},
+      "sharedPropertyTypeMapping": {},
+      "linkTypes": [
+        {
+          "linkTypeRid": "ri.MailRouteRule.route-rule-verification-runs.OtehonVerificationRun",
+          "status": "ACTIVE",
+          "apiName": "routeRule",
+          "displayName": "Mail Route Rule",
+          "objectTypeApiName": "MailRouteRule",
+          "cardinality": "ONE",
+          "foreignKeyPropertyApiName": "ruleId"
+        }
+      ]
+    }
+  },
+  "queryTypes": {},
+  "actionTypes": {
+    "register-mail-route-rule": {
+      "rid": "ri.action.register-mail-route-rule",
+      "apiName": "register-mail-route-rule",
+      "displayName": "Register Mail Route Rule",
+      "description": "Validate and register an aiueos mailer route admission rule with zero plaintext fallbacks and empty effects.",
+      "parameters": {
+        "ruleId": {
+          "displayName": "RuleId",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "nsidPrefix": {
+          "displayName": "NsidPrefix",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "wasmComponent": {
+          "displayName": "WasmComponent",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "wasmFilename": {
+          "displayName": "WasmFilename",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "routeDecision": {
+          "displayName": "RouteDecision",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "type": "oneOf",
+                "options": [
+                  {
+                    "displayName": "dispatcher",
+                    "value": "dispatcher"
+                  },
+                  {
+                    "displayName": "pds",
+                    "value": "pds"
+                  },
+                  {
+                    "displayName": "direct-read",
+                    "value": "direct-read"
+                  },
+                  {
+                    "displayName": "reject",
+                    "value": "reject"
+                  }
+                ],
+                "otherValuesAllowed": false
+              }
+            }
+          }
+        },
+        "directReadAllowed": {
+          "displayName": "DirectReadAllowed",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "boolean"
+          },
+          "typeClasses": []
+        },
+        "plaintextFallbackCount": {
+          "displayName": "PlaintextFallbackCount",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "integer"
+          },
+          "typeClasses": []
+        },
+        "memoryPages": {
+          "displayName": "MemoryPages",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "integer"
+          },
+          "typeClasses": []
+        },
+        "fuelLimit": {
+          "displayName": "FuelLimit",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "integer"
+          },
+          "typeClasses": []
+        },
+        "effectsEmpty": {
+          "displayName": "EffectsEmpty",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "boolean"
+          },
+          "typeClasses": []
+        },
+        "egressPermitted": {
+          "displayName": "EgressPermitted",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "boolean"
+          },
+          "typeClasses": []
+        },
+        "dryRunVerified": {
+          "displayName": "DryRunVerified",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "boolean"
+          },
+          "typeClasses": []
+        },
+        "executionMode": {
+          "displayName": "ExecutionMode",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "type": "oneOf",
+                "options": [
+                  {
+                    "displayName": "VALIDATE_ONLY",
+                    "value": "VALIDATE_ONLY"
+                  },
+                  {
+                    "displayName": "VALIDATE_AND_EXECUTE",
+                    "value": "VALIDATE_AND_EXECUTE"
+                  }
+                ],
+                "otherValuesAllowed": false
+              }
+            }
+          }
+        },
+        "validationDigest": {
+          "displayName": "ValidationDigest",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "status": {
+          "displayName": "Status",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "type": "oneOf",
+                "options": [
+                  {
+                    "displayName": "validated",
+                    "value": "validated"
+                  },
+                  {
+                    "displayName": "planned",
+                    "value": "planned"
+                  },
+                  {
+                    "displayName": "verified",
+                    "value": "verified"
+                  },
+                  {
+                    "displayName": "rejected",
+                    "value": "rejected"
+                  }
+                ],
+                "otherValuesAllowed": false
+              }
+            }
+          }
+        },
+        "verifiedAt": {
+          "displayName": "VerifiedAt",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "timestamp"
+          },
+          "typeClasses": []
+        }
+      },
+      "operations": [
+        {
+          "type": "createObject",
+          "objectTypeApiName": "MailRouteRule"
+        }
+      ],
+      "status": "ACTIVE"
+    },
+    "register-mail-binding": {
+      "rid": "ri.action.register-mail-binding",
+      "apiName": "register-mail-binding",
+      "displayName": "Register Mail Binding",
+      "description": "Register an authenticated alias address to holder DID and public key-fingerprint binding (zero raw credentials).",
+      "parameters": {
+        "bindingId": {
+          "displayName": "BindingId",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "aliasAddress": {
+          "displayName": "AliasAddress",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "holderDid": {
+          "displayName": "HolderDid",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "credentialKeyFingerprint": {
+          "displayName": "CredentialKeyFingerprint",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "isActive": {
+          "displayName": "IsActive",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "boolean"
+          },
+          "typeClasses": []
+        },
+        "egressPermitted": {
+          "displayName": "EgressPermitted",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "boolean"
+          },
+          "typeClasses": []
+        },
+        "dryRunVerified": {
+          "displayName": "DryRunVerified",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "boolean"
+          },
+          "typeClasses": []
+        },
+        "executionMode": {
+          "displayName": "ExecutionMode",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "type": "oneOf",
+                "options": [
+                  {
+                    "displayName": "VALIDATE_ONLY",
+                    "value": "VALIDATE_ONLY"
+                  },
+                  {
+                    "displayName": "VALIDATE_AND_EXECUTE",
+                    "value": "VALIDATE_AND_EXECUTE"
+                  }
+                ],
+                "otherValuesAllowed": false
+              }
+            }
+          }
+        },
+        "validationDigest": {
+          "displayName": "ValidationDigest",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "status": {
+          "displayName": "Status",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "type": "oneOf",
+                "options": [
+                  {
+                    "displayName": "validated",
+                    "value": "validated"
+                  },
+                  {
+                    "displayName": "planned",
+                    "value": "planned"
+                  },
+                  {
+                    "displayName": "verified",
+                    "value": "verified"
+                  },
+                  {
+                    "displayName": "rejected",
+                    "value": "rejected"
+                  }
+                ],
+                "otherValuesAllowed": false
+              }
+            }
+          }
+        },
+        "boundAt": {
+          "displayName": "BoundAt",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "timestamp"
+          },
+          "typeClasses": []
+        }
+      },
+      "operations": [
+        {
+          "type": "createObject",
+          "objectTypeApiName": "MailBinding"
+        }
+      ],
+      "status": "ACTIVE"
+    },
+    "register-delivery-authority-snapshot": {
+      "rid": "ri.action.register-delivery-authority-snapshot",
+      "apiName": "register-delivery-authority-snapshot",
+      "displayName": "Register Delivery Authority Snapshot",
+      "description": "Register a signed dango delivery authority snapshot with bounded size (<=65536 bytes) and freshness window.",
+      "parameters": {
+        "snapshotId": {
+          "displayName": "SnapshotId",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "tenantId": {
+          "displayName": "TenantId",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "holderDid": {
+          "displayName": "HolderDid",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "snapshotCid": {
+          "displayName": "SnapshotCid",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "snapshotSha256": {
+          "displayName": "SnapshotSha256",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "trustRootSha256": {
+          "displayName": "TrustRootSha256",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "maxBytes": {
+          "displayName": "MaxBytes",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "integer"
+          },
+          "typeClasses": []
+        },
+        "isRevoked": {
+          "displayName": "IsRevoked",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "boolean"
+          },
+          "typeClasses": []
+        },
+        "issuedAt": {
+          "displayName": "IssuedAt",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "timestamp"
+          },
+          "typeClasses": []
+        },
+        "expiresAt": {
+          "displayName": "ExpiresAt",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "timestamp"
+          },
+          "typeClasses": []
+        },
+        "egressPermitted": {
+          "displayName": "EgressPermitted",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "boolean"
+          },
+          "typeClasses": []
+        },
+        "dryRunVerified": {
+          "displayName": "DryRunVerified",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "boolean"
+          },
+          "typeClasses": []
+        },
+        "executionMode": {
+          "displayName": "ExecutionMode",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "type": "oneOf",
+                "options": [
+                  {
+                    "displayName": "VALIDATE_ONLY",
+                    "value": "VALIDATE_ONLY"
+                  },
+                  {
+                    "displayName": "VALIDATE_AND_EXECUTE",
+                    "value": "VALIDATE_AND_EXECUTE"
+                  }
+                ],
+                "otherValuesAllowed": false
+              }
+            }
+          }
+        },
+        "validationDigest": {
+          "displayName": "ValidationDigest",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "status": {
+          "displayName": "Status",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "type": "oneOf",
+                "options": [
+                  {
+                    "displayName": "validated",
+                    "value": "validated"
+                  },
+                  {
+                    "displayName": "planned",
+                    "value": "planned"
+                  },
+                  {
+                    "displayName": "verified",
+                    "value": "verified"
+                  },
+                  {
+                    "displayName": "rejected",
+                    "value": "rejected"
+                  }
+                ],
+                "otherValuesAllowed": false
+              }
+            }
+          }
+        }
+      },
+      "operations": [
+        {
+          "type": "createObject",
+          "objectTypeApiName": "DeliveryAuthoritySnapshot"
+        }
+      ],
+      "status": "ACTIVE"
+    },
+    "record-private-mail-envelope": {
+      "rid": "ri.action.record-private-mail-envelope",
+      "apiName": "record-private-mail-envelope",
+      "displayName": "Record Private Mail Envelope",
+      "description": "Record ciphertext-only private mail envelope metadata after verifying active binding, route rule, and fresh non-revoked delivery authority snapshot.",
+      "parameters": {
+        "envelopeId": {
+          "displayName": "EnvelopeId",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "messageId": {
+          "displayName": "MessageId",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "schemaVersion": {
+          "displayName": "SchemaVersion",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "ruleId": {
+          "displayName": "RuleId",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "snapshotId": {
+          "displayName": "SnapshotId",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "bindingId": {
+          "displayName": "BindingId",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "authorDid": {
+          "displayName": "AuthorDid",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "recipientCount": {
+          "displayName": "RecipientCount",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "integer"
+          },
+          "typeClasses": []
+        },
+        "ciphertextCid": {
+          "displayName": "CiphertextCid",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "ciphertextSha256": {
+          "displayName": "CiphertextSha256",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "emailStatus": {
+          "displayName": "EmailStatus",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "type": "oneOf",
+                "options": [
+                  {
+                    "displayName": "EMAIL_STATUS_TYPE_UNSPECIFIED",
+                    "value": "EMAIL_STATUS_TYPE_UNSPECIFIED"
+                  },
+                  {
+                    "displayName": "EMAIL_STATUS_TYPE_QUEUED",
+                    "value": "EMAIL_STATUS_TYPE_QUEUED"
+                  },
+                  {
+                    "displayName": "EMAIL_STATUS_TYPE_SENDING",
+                    "value": "EMAIL_STATUS_TYPE_SENDING"
+                  },
+                  {
+                    "displayName": "EMAIL_STATUS_TYPE_SENT",
+                    "value": "EMAIL_STATUS_TYPE_SENT"
+                  },
+                  {
+                    "displayName": "EMAIL_STATUS_TYPE_DELIVERED",
+                    "value": "EMAIL_STATUS_TYPE_DELIVERED"
+                  },
+                  {
+                    "displayName": "EMAIL_STATUS_TYPE_BOUNCED",
+                    "value": "EMAIL_STATUS_TYPE_BOUNCED"
+                  },
+                  {
+                    "displayName": "EMAIL_STATUS_TYPE_FAILED",
+                    "value": "EMAIL_STATUS_TYPE_FAILED"
+                  }
+                ],
+                "otherValuesAllowed": false
+              }
+            }
+          }
+        },
+        "bccSupported": {
+          "displayName": "BccSupported",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "boolean"
+          },
+          "typeClasses": []
+        },
+        "egressPermitted": {
+          "displayName": "EgressPermitted",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "boolean"
+          },
+          "typeClasses": []
+        },
+        "dryRunVerified": {
+          "displayName": "DryRunVerified",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "boolean"
+          },
+          "typeClasses": []
+        },
+        "executionMode": {
+          "displayName": "ExecutionMode",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "type": "oneOf",
+                "options": [
+                  {
+                    "displayName": "VALIDATE_ONLY",
+                    "value": "VALIDATE_ONLY"
+                  },
+                  {
+                    "displayName": "VALIDATE_AND_EXECUTE",
+                    "value": "VALIDATE_AND_EXECUTE"
+                  }
+                ],
+                "otherValuesAllowed": false
+              }
+            }
+          }
+        },
+        "validationDigest": {
+          "displayName": "ValidationDigest",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "status": {
+          "displayName": "Status",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "type": "oneOf",
+                "options": [
+                  {
+                    "displayName": "validated",
+                    "value": "validated"
+                  },
+                  {
+                    "displayName": "planned",
+                    "value": "planned"
+                  },
+                  {
+                    "displayName": "verified",
+                    "value": "verified"
+                  },
+                  {
+                    "displayName": "rejected",
+                    "value": "rejected"
+                  }
+                ],
+                "otherValuesAllowed": false
+              }
+            }
+          }
+        },
+        "sealedAt": {
+          "displayName": "SealedAt",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "timestamp"
+          },
+          "typeClasses": []
+        }
+      },
+      "operations": [
+        {
+          "type": "createObject",
+          "objectTypeApiName": "PrivateMailEnvelope"
+        }
+      ],
+      "status": "ACTIVE"
+    },
+    "record-revocation-receipt": {
+      "rid": "ri.action.record-revocation-receipt",
+      "apiName": "record-revocation-receipt",
+      "displayName": "Record Revocation Receipt",
+      "description": "Record a signed local revocation receipt against an existing DeliveryAuthoritySnapshot and PrivateMailEnvelope.",
+      "parameters": {
+        "revocationId": {
+          "displayName": "RevocationId",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "snapshotId": {
+          "displayName": "SnapshotId",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "envelopeId": {
+          "displayName": "EnvelopeId",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "tenantId": {
+          "displayName": "TenantId",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "revokedCid": {
+          "displayName": "RevokedCid",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "revocationScope": {
+          "displayName": "RevocationScope",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "reasonCode": {
+          "displayName": "ReasonCode",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "type": "oneOf",
+                "options": [
+                  {
+                    "displayName": "user-requested",
+                    "value": "user-requested"
+                  },
+                  {
+                    "displayName": "key-compromise",
+                    "value": "key-compromise"
+                  },
+                  {
+                    "displayName": "binding-superseded",
+                    "value": "binding-superseded"
+                  },
+                  {
+                    "displayName": "policy-violation",
+                    "value": "policy-violation"
+                  }
+                ],
+                "otherValuesAllowed": false
+              }
+            }
+          }
+        },
+        "egressPermitted": {
+          "displayName": "EgressPermitted",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "boolean"
+          },
+          "typeClasses": []
+        },
+        "dryRunVerified": {
+          "displayName": "DryRunVerified",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "boolean"
+          },
+          "typeClasses": []
+        },
+        "executionMode": {
+          "displayName": "ExecutionMode",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "type": "oneOf",
+                "options": [
+                  {
+                    "displayName": "VALIDATE_ONLY",
+                    "value": "VALIDATE_ONLY"
+                  },
+                  {
+                    "displayName": "VALIDATE_AND_EXECUTE",
+                    "value": "VALIDATE_AND_EXECUTE"
+                  }
+                ],
+                "otherValuesAllowed": false
+              }
+            }
+          }
+        },
+        "validationDigest": {
+          "displayName": "ValidationDigest",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "status": {
+          "displayName": "Status",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "type": "oneOf",
+                "options": [
+                  {
+                    "displayName": "validated",
+                    "value": "validated"
+                  },
+                  {
+                    "displayName": "planned",
+                    "value": "planned"
+                  },
+                  {
+                    "displayName": "verified",
+                    "value": "verified"
+                  },
+                  {
+                    "displayName": "rejected",
+                    "value": "rejected"
+                  }
+                ],
+                "otherValuesAllowed": false
+              }
+            }
+          }
+        },
+        "revokedAt": {
+          "displayName": "RevokedAt",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "timestamp"
+          },
+          "typeClasses": []
+        }
+      },
+      "operations": [
+        {
+          "type": "createObject",
+          "objectTypeApiName": "RevocationReceipt"
+        }
+      ],
+      "status": "ACTIVE"
+    },
+    "record-otehon-verification-run": {
+      "rid": "ri.action.record-otehon-verification-run",
+      "apiName": "record-otehon-verification-run",
+      "displayName": "Record Otehon Verification Run",
+      "description": "Record a typed otehon/verify-local.mts verification receipt with pinned commit hashes and 7 CLJC mail suites.",
+      "parameters": {
+        "runId": {
+          "displayName": "RunId",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "ruleId": {
+          "displayName": "RuleId",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "executionPlane": {
+          "displayName": "ExecutionPlane",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "type": "oneOf",
+                "options": [
+                  {
+                    "displayName": "awai-vm-linux",
+                    "value": "awai-vm-linux"
+                  },
+                  {
+                    "displayName": "local-node24",
+                    "value": "local-node24"
+                  }
+                ],
+                "otherValuesAllowed": false
+              }
+            }
+          }
+        },
+        "apexCommit": {
+          "displayName": "ApexCommit",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "kbbCommit": {
+          "displayName": "KbbCommit",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "kotobaCommitPrimary": {
+          "displayName": "KotobaCommitPrimary",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "kotobaCommitSecondary": {
+          "displayName": "KotobaCommitSecondary",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "suiteCount": {
+          "displayName": "SuiteCount",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "integer"
+          },
+          "typeClasses": []
+        },
+        "cleanWorktreesVerified": {
+          "displayName": "CleanWorktreesVerified",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "boolean"
+          },
+          "typeClasses": []
+        },
+        "dryRunOnly": {
+          "displayName": "DryRunOnly",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "boolean"
+          },
+          "typeClasses": []
+        },
+        "egressPermitted": {
+          "displayName": "EgressPermitted",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "boolean"
+          },
+          "typeClasses": []
+        },
+        "dryRunVerified": {
+          "displayName": "DryRunVerified",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "boolean"
+          },
+          "typeClasses": []
+        },
+        "executionMode": {
+          "displayName": "ExecutionMode",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "type": "oneOf",
+                "options": [
+                  {
+                    "displayName": "VALIDATE_ONLY",
+                    "value": "VALIDATE_ONLY"
+                  },
+                  {
+                    "displayName": "VALIDATE_AND_EXECUTE",
+                    "value": "VALIDATE_AND_EXECUTE"
+                  }
+                ],
+                "otherValuesAllowed": false
+              }
+            }
+          }
+        },
+        "validationDigest": {
+          "displayName": "ValidationDigest",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": []
+        },
+        "status": {
+          "displayName": "Status",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "string"
+          },
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "type": "oneOf",
+                "options": [
+                  {
+                    "displayName": "validated",
+                    "value": "validated"
+                  },
+                  {
+                    "displayName": "planned",
+                    "value": "planned"
+                  },
+                  {
+                    "displayName": "verified",
+                    "value": "verified"
+                  },
+                  {
+                    "displayName": "rejected",
+                    "value": "rejected"
+                  }
+                ],
+                "otherValuesAllowed": false
+              }
+            }
+          }
+        },
+        "verifiedAt": {
+          "displayName": "VerifiedAt",
+          "description": "",
+          "required": true,
+          "dataType": {
+            "type": "timestamp"
+          },
+          "typeClasses": []
+        }
+      },
+      "operations": [
+        {
+          "type": "createObject",
+          "objectTypeApiName": "OtehonVerificationRun"
+        }
+      ],
+      "status": "ACTIVE"
+    }
+  },
+  "actionTypesFullMetadata": {},
+  "ontology": {
+    "apiName": "app-mailer",
+    "rid": "ri.ontology.itonami.ontology.app-mailer",
+    "displayName": "Awai Private Mail, Route Admission & Delivery Authority Ontology",
+    "description": "Palantir Foundry OSDK ontology for network-awai/app-mailer: pure aiueos mailer route rules, ciphertext-only E2EE private mail envelopes, dango delivery authority snapshots, revocation receipts, mail bindings, and otehon verification runs under ADR-2608130100 & ADR-0093."
+  },
+  "valueTypes": {}
+}

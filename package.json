@@ -1,0 +1,35 @@
+{
+  "name": "@awai/app-mailer",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.17.1",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "check:hygiene": "node scripts/check-hygiene.mts",
+    "verify:local": "node otehon/verify-local.mts",
+    "compile:ontology": "maker --input osdk/ontology.mts --output osdk/ontology.json --lockfile osdk/schema-lock.json",
+    "generate:sdk": "node osdk/generate-sdk.mts --write && pnpm run build:sdk",
+    "build:sdk": "tsc --module NodeNext --target ES2024 --strict --skipLibCheck --declaration --outDir osdk/sdk/dist osdk/sdk/index.ts",
+    "check:sdk": "node osdk/generate-sdk.mts",
+    "check:types": "pnpm run build:sdk && tsc --noEmit",
+    "test:verify-local": "node --test test/verify-local.test.mts",
+    "test:osdk": "pnpm run build:sdk && node --test osdk/osdk.test.mts",
+    "test": "pnpm run test:verify-local && pnpm run test:osdk",
+    "osdk": "node osdk/cli.mts",
+    "check": "pnpm run check:hygiene && pnpm run check:sdk && pnpm run check:types && node osdk/cli.mts validate && pnpm run test"
+  },
+  "dependencies": {
+    "@osdk/api": "2.95.0",
+    "@osdk/client": "2.95.0"
+  },
+  "devDependencies": {
+    "@osdk/generator": "2.95.0",
+    "@osdk/generator-converters.ontologyir": "2.95.0",
+    "@osdk/maker": "0.94.0",
+    "@types/node": "24.13.2",
+    "typescript": "5.9.3"
+  }
+}
