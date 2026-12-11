@@ -1,0 +1,86 @@
+{
+  "ontologyRid": "ri.ontology.itonami.ontology.app-mailer",
+  "ontologyApiName": "app-mailer",
+  "sdkSha256": "57fe7a644eb5b614baac08e091f4e2e682668bf58541b0b29bc62885a23b968d",
+  "fileCount": 19,
+  "ontologyJsonSha256": "46b370c812484ada8ec3432e9adc10f1cdebd5ccb51ccd7f1ab62879dc828c22",
+  "ontologyMetadataSha256": "26b59d24980f068f87432a1a281e1b6665c60962bb41ad151b1c8f198a621174",
+  "files": [
+    {
+      "path": "sdk/OntologyMetadata.ts",
+      "sha256": "37e80f6b1239175df470d599970529dff891524e87941b93e014c3135925e1dc"
+    },
+    {
+      "path": "sdk/index.ts",
+      "sha256": "9ab88cff2ace17dac61d97623054903c8c7e8429714e8989ec9d8a043bbcc019"
+    },
+    {
+      "path": "sdk/ontology/actions.ts",
+      "sha256": "4e9e94f9dcc526392afbeeca244d5e94dff8ddc30abe7d087b26fed24527906f"
+    },
+    {
+      "path": "sdk/ontology/actions/recordOtehonVerificationRun.ts",
+      "sha256": "a66e5f66e58a82f4ebfb2a5bad3a75ff70a6b60866f69c6c24f58787fa10dfae"
+    },
+    {
+      "path": "sdk/ontology/actions/recordPrivateMailEnvelope.ts",
+      "sha256": "06f70b0a695b246ceb60c2191227dd4f88174ae9ff77b3895e958c1bd9a5a8e6"
+    },
+    {
+      "path": "sdk/ontology/actions/recordRevocationReceipt.ts",
+      "sha256": "e495b0d3253b43adfd9c5aeb7c706dd51e45f3dd0ad80fe45dbea07e0d0082ca"
+    },
+    {
+      "path": "sdk/ontology/actions/registerDeliveryAuthoritySnapshot.ts",
+      "sha256": "dd18314d1764e24853ea226f2ca8c64f3ff66bde4b423e4b503a892c0fb47c17"
+    },
+    {
+      "path": "sdk/ontology/actions/registerMailBinding.ts",
+      "sha256": "695526c59e9d9af8834bcf827209cc89b6d8098e1d86e74f7fcada17ed8fe6a9"
+    },
+    {
+      "path": "sdk/ontology/actions/registerMailRouteRule.ts",
+      "sha256": "72a57bf6b1bdb4fa0243da247aadeeda43f30d06a76bb1788e966a418c26d561"
+    },
+    {
+      "path": "sdk/ontology/agents.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "sdk/ontology/interfaces.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "sdk/ontology/objects.ts",
+      "sha256": "18582455bf741f6e84a718f651ef08413965a33bd58a1fb5cb2ab204baa9a5c9"
+    },
+    {
+      "path": "sdk/ontology/objects/DeliveryAuthoritySnapshot.ts",
+      "sha256": "dc656d92aac33197847c8cb261ba8074b0ad8f5559a9f8696dd696a460f12902"
+    },
+    {
+      "path": "sdk/ontology/objects/MailBinding.ts",
+      "sha256": "60225dc11f908c1ee65b5d9c36d25a6b9113214be6f612b61f18606df67f1a92"
+    },
+    {
+      "path": "sdk/ontology/objects/MailRouteRule.ts",
+      "sha256": "a86ede9f628eb6cae1b9e1064c69c64b2feb8fce36ec8f07c41f6a16a3a2add6"
+    },
+    {
+      "path": "sdk/ontology/objects/OtehonVerificationRun.ts",
+      "sha256": "84fad72c1194a27a5b9701c521092d3ac5723118b99609371c70e7fbaebdb5fa"
+    },
+    {
+      "path": "sdk/ontology/objects/PrivateMailEnvelope.ts",
+      "sha256": "f69a1a155e08d9e5aa4e06b8b9e2fc6e8fb548a1bcd7212f9c316b644356666a"
+    },
+    {
+      "path": "sdk/ontology/objects/RevocationReceipt.ts",
+      "sha256": "e7d844581030df14e22167252e09d720df6990eee3d515a78a0d023c06033d75"
+    },
+    {
+      "path": "sdk/ontology/queries.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    }
+  ]
+}
